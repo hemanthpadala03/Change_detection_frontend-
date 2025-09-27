@@ -1,41 +1,80 @@
-<<<<<<< HEAD
-# Change_detection_frontend-
-frontend for the change detection project hosted on vercel 
-=======
-This is a [Next.js](https://nextjs.org) project bootstrapped with [`create-next-app`](https://nextjs.org/docs/app/api-reference/cli/create-next-app).
+text
+# Change Detection Frontend
+
+Frontend for the Change Detection project built with Next.js and deployed on Vercel.
+
+## Live Demo
+
+[https://change-detection-frontend.vercel.app/](https://change-detection-frontend.vercel.app/)
+
+## Overview
+
+This Next.js frontend provides the user interface for the Change Detection system. It connects to a backend API to perform detection, present results, and support user interactions.
+
+## Technologies Used
+
+- Next.js (React framework for server-side rendering and static sites)
+- TypeScript
+- PostCSS
+- Vercel for hosting and continuous deployment
+
+## Project Structure
+
+- `app/` - Main application source code including pages and React components
+- `public/` - Static assets like images and icons
+- `.gitignore` - Specifies intentionally untracked files to ignore
+- `next.config.ts` - Next.js configuration file
+- `package.json` & `package-lock.json` - NPM packages and version lock file
+- `postcss.config.mjs` - PostCSS configuration for styling
+- `tsconfig.json` - TypeScript compiler options
 
 ## Getting Started
 
-First, run the development server:
+To run the project locally, follow these steps:
 
-```bash
+1. Clone the repository:
+
+git clone https://github.com/your_username/Change_detection_frontend-.git
+cd Change_detection_frontend-
+
+text
+
+2. Install dependencies:
+
+npm install
+
+text
+
+3. Start the development server:
+
 npm run dev
-# or
-yarn dev
-# or
-pnpm dev
-# or
-bun dev
-```
 
-Open [http://localhost:3000](http://localhost:3000) with your browser to see the result.
+text
 
-You can start editing the page by modifying `app/page.tsx`. The page auto-updates as you edit the file.
+4. Open your browser and go to:
 
-This project uses [`next/font`](https://nextjs.org/docs/app/building-your-application/optimizing/fonts) to automatically optimize and load [Geist](https://vercel.com/font), a new font family for Vercel.
+http://localhost:3000
 
-## Learn More
+text
 
-To learn more about Next.js, take a look at the following resources:
+## Deployment
 
-- [Next.js Documentation](https://nextjs.org/docs) - learn about Next.js features and API.
-- [Learn Next.js](https://nextjs.org/learn) - an interactive Next.js tutorial.
+This project is hosted on [Vercel](https://vercel.com/), which automatically redeploys the site on every push to the GitHub `main` branch.
 
-You can check out [the Next.js GitHub repository](https://github.com/vercel/next.js) - your feedback and contributions are welcome!
+## Environment Variables
 
-## Deploy on Vercel
+If your project requires environment variables (e.g., for backend API URLs), define them on Vercel or locally in a `.env.local` file.
 
-The easiest way to deploy your Next.js app is to use the [Vercel Platform](https://vercel.com/new?utm_medium=default-template&filter=next.js&utm_source=create-next-app&utm_campaign=create-next-app-readme) from the creators of Next.js.
+## Contributing
 
-Check out our [Next.js deployment documentation](https://nextjs.org/docs/app/building-your-application/deploying) for more details.
->>>>>>> 3e7e2bc (Initial commit from Create Next App)
+Contributions are welcome. Feel free to open issues or submit pull requests.
+
+## License
+
+Add your preferred license here, for example:
+
+This project is licensed under the MIT License - see the [LICENSE](LICENSE) file for details.
+
+---
+
+For more information or inquiries, please contact the project owner.
