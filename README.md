@@ -1,4 +1,3 @@
-text
 # Change Detection Frontend
 
 A Next.js frontend application for the Change Detection project, built with TypeScript and deployed on Vercel.
@@ -20,17 +19,17 @@ This frontend provides an intuitive user interface for the Change Detection syst
 
 ## 📁 Project Structure
 
-├── app/ # Next.js app directory (pages & components)
-├── public/ # Static assets (images, icons, etc.)
-├── .gitignore # Git ignore file
-├── next.config.ts # Next.js configuration
-├── package.json # Project dependencies and scripts
-├── package-lock.json # Dependency lock file
-├── postcss.config.mjs # PostCSS configuration
-├── README.md # Project documentation
-└── tsconfig.json # TypeScript configuration
-
-text
+```
+├── app/                    # Next.js app directory (pages & components)
+├── public/                 # Static assets (images, icons, etc.)
+├── .gitignore             # Git ignore file
+├── next.config.ts         # Next.js configuration
+├── package.json           # Project dependencies and scripts
+├── package-lock.json      # Dependency lock file
+├── postcss.config.mjs     # PostCSS configuration
+├── README.md              # Project documentation
+└── tsconfig.json          # TypeScript configuration
+```
 
 ## 🚀 Getting Started
 
@@ -42,23 +41,23 @@ text
 ### Installation
 
 1. **Clone the repository**
-git clone https://github.com/padarthikeerthisri/change_detection.git
-cd change_detection
-
-text
+   ```bash
+   git clone https://github.com/padarthikeerthisri/change_detection.git
+   cd change_detection
+   ```
 
 2. **Install dependencies**
-npm install
-
-text
+   ```bash
+   npm install
+   ```
 
 3. **Run the development server**
-npm run dev
-
-text
+   ```bash
+   npm run dev
+   ```
 
 4. **Open your browser**
-Navigate to [http://localhost:3000](http://localhost:3000) to see the application.
+   Navigate to [http://localhost:3000](http://localhost:3000) to see the application.
 
 ## 📦 Available Scripts
 
@@ -83,9 +82,9 @@ To deploy manually:
 
 If your application requires environment variables, create a `.env.local` file in the root directory:
 
+```env
 NEXT_PUBLIC_API_URL=your_backend_api_url
-
-text
+```
 
 ## 🤝 Contributing
 
